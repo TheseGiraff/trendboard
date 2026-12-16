@@ -68,6 +68,30 @@
  "news": [
   {
    "bereich": "KI",
+   "titel": "Google Deepmind stellt Musik-KI Lyria 4 vor",
+   "text": "Das neue Modell kann hochgeladene Audioaufnahmen wie Gitarrenspuren per Texteingabe gezielt bearbeiten und zu Songs ausbauen. Die schrittweise Integration in Googles Dienste hat begonnen, weiterführende Werkzeuge sollen in den kommenden Monaten folgen.",
+   "quelle": "The Decoder",
+   "url": "https://the-decoder.de/googles-neue-musik-ki-lyria-4-laesst-nutzer-eigene-aufnahmen-hochladen-und-daraus-fertige-songs-bauen/",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "KI",
+   "titel": "Kling 4.5 erzeugt Videos bis zu 45 Sekunden Länge",
+   "text": "Die Preview des KI-Videomodells generiert zusammenhängende Clips in einem Durchgang. Neben lippensynchroner Sprache in diversen Sprachen liefert das System auch passende Stereomusik und Soundeffekte.",
+   "quelle": "The Decoder",
+   "url": "https://the-decoder.de/neues-ki-videomodell-kling-4-5-erzeugt-clips-von-bis-zu-45-sekunden-in-einem-durchgang/",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "KI",
+   "titel": "Microsoft streicht BIOS-Unterstützung für Windows",
+   "text": "Zukünftige Versionen von Windows 11 und Windows Server setzen zwingend auf UEFI und beenden die Kompatibilität mit dem klassischen BIOS sowie CSM. Ab Januar 2027 werden betroffene Systeme keine neuen Insider-Builds mehr erhalten.",
+   "quelle": "ComputerBase",
+   "url": "https://www.computerbase.de/news/betriebssysteme/sicherheit-beim-startvorgang-microsoft-streicht-legacy-bios-aus-windows-11-und-server.100843/",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "KI",
    "titel": "Steigende Speicherpreise: AMD verteuert GPUs und GDDR6",
    "text": "Ab Januar 2027 verlangt AMD mehr Geld von seinen Partnern für Radeon-Chips und Grafikspeicher. Besonders GDDR6-VRAM verteuert sich um rund 20 Prozent.",
    "quelle": "ComputerBase",
@@ -83,27 +107,27 @@
    "seit": "2026-12-16"
   },
   {
-   "bereich": "KI",
-   "titel": "Deepseek V4.1 Flash führt Rangliste für Hacking-Aufgaben an",
-   "text": "Das neue Open-Weights-Modell meisterte in der Blackbox Arena 37 von 100 Sicherheitsaufgaben und übertraf damit teurere Konkurrenten. Mit rund einem Dollar pro Lösung erwies es sich zudem als besonders kostengünstig.",
-   "quelle": "The Decoder",
-   "url": "https://the-decoder.de/deepseeks-neues-ki-modell-hackt-besser-und-billiger-als-die-konkurrenz/",
+   "bereich": "Spiele",
+   "titel": "World of Tanks kündigt Battle Pass zur Weihnachtszeit an",
+   "text": "Am 18. Dezember startet das Event „Christmas Conspiracy“ mit zwei rivalisierenden Fraktionen. Spieler können sich entscheiden, ob sie festliche Belohnungen erspielen oder die Feiertage im Spiel sabotieren wollen.",
+   "quelle": "Steam",
+   "url": "https://store.steampowered.com/news/app/1407200/view/1851729137129508",
    "seit": "2026-12-16"
   },
   {
-   "bereich": "KI",
-   "titel": "GPT-6 Cyber passt Schadcode eigenständig im laufenden Betrieb an",
-   "text": "OpenAI hat an einer Server-Schwachstelle gezeigt, wie ein KI-Modell Exploits zur Laufzeit erfolgreich modifizieren kann. Während der ursprüngliche Angriffscode fehlschlug, passte die KI den Code jeweils passgenau an.",
-   "quelle": "ComputerBase",
-   "url": "https://www.computerbase.de/news/apps/weniger-zeit-fuer-patches-gpt-6-passt-schadcode-in-echtzeit-ans-zielsystem-an.100845/",
+   "bereich": "Spiele",
+   "titel": "World of Tanks startet Modus Winter-Raid",
+   "text": "In temporären Drei-Team-Gefechten sammeln Spieler Geschenke auf verschneiten Karten, um Event-Münzen zu erbeuten. Der Festtagsmodus läuft bis zum 21. Dezember.",
+   "quelle": "Steam",
+   "url": "https://store.steampowered.com/news/app/1407200/view/1851095567591171",
    "seit": "2026-12-16"
   },
   {
-   "bereich": "KI",
-   "titel": "Google Gemini steuert Rechner im Hintergrund",
-   "text": "Die Mac-App von Google Gemini kann Aufgaben wie Webformulare oder Fotobearbeitung nun eigenständig im Hintergrund erledigen. Bildschirm und Maus bleiben währenddessen für den Nutzer frei bedienbar.",
-   "quelle": "The Decoder",
-   "url": "https://the-decoder.de/googles-antwort-auf-openai-gemini-steuert-den-computer-jetzt-eigenstaendig-im-hintergrund66681-2/",
+   "bereich": "Spiele",
+   "titel": "Workers & Resources: Update 1.2.0.9 bringt Fixes und Gebäude",
+   "text": "Der erste Patch nach der Veröffentlichung der Weltraum-Erweiterung behebt Probleme mit Kampagnenzielen und Raketenstarts. Zudem ergänzen die Entwickler neue Fahrzeuge und Fabrikgebäude.",
+   "quelle": "Steam",
+   "url": "https://store.steampowered.com/news/app/784150/view/1850460852981559",
    "seit": "2026-12-16"
   },
   {
@@ -378,29 +402,84 @@
   {
    "bereich": "KI",
    "titel": "Sorge vor Verdrängung offener KI-Modelle",
-   "text": "Einige Beobachter befürchten, dass staatliche und kommerzielle Stellen offene KI-Gewichte einschränken könnten, um proprietäre Superkonzerne zu stützen.",
+   "text": "In der Entwicklerszene wird befürchtet, dass Regierungen und marktführende Konzerne offene KI-Gewichte zugunsten proprietärer Systeme einschränken könnten. Diskutiert werden Gegenmaßnahmen wie die weltweite Dezentralisierung von Modell-Downloads.",
    "quelle": "Hacker News",
    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
    "punkte": 987,
    "kommentare": 0
   },
   {
+   "bereich": "KI",
+   "titel": "Forderung nach Prüfsummen für Modell-Archive",
+   "text": "Nutzer verlangen klare kryptografische Hashes auf Plattformen für Open-Source-Modelle. Da immer mehr Derivate und Modifikationen im Umlauf seien, fehle andernfalls die Nachvollziehbarkeit des echten Ursprungs.",
+   "quelle": "Hacker News",
+   "url": "https://openface.co/",
+   "punkte": 1011,
+   "kommentare": 0
+  },
+  {
    "bereich": "Spiele",
-   "titel": "Kritik an bunten und cartoonartigen Panzer-Skins",
-   "text": "Einige Spieler stören sich massiv an unrealistischen Event-Lackierungen und schalten diese daher lieber komplett ab.",
+   "titel": "Wunsch nach modularen Fahrzeug-Baukästen in Gates of Hell",
+   "text": "Spieler äußern großes Interesse an Community-Erweiterungen, die eigene Panzerkreationen und Baukastensysteme im Spiel ermöglichen. Gleichzeitig wird über Schnittstellen zu bestehenden Modifikationen beraten.",
    "quelle": "Reddit",
-   "url": "https://www.reddit.com/r/WorldofTanks/comments/1ya2abf/i_just_cant_with_these_cartoon_looking_3d_styles/",
+   "url": "https://www.reddit.com/r/GatesOfHellOstfront/comments/1yjef2x/hearts_of_conquest_mod_showcase_modular_research/",
+   "punkte": 220,
+   "kommentare": 47
+  },
+  {
+   "bereich": "Spiele",
+   "titel": "Unterscheidung zwischen Belohnungs- und Premium-Panzern",
+   "text": "In der WoT-Community wird gefordert, dass Wargaming die Unterschiede zwischen reinen Belohnungs- und echten Premium-Fahrzeugen optisch eindeutiger hervorhebt. Mit Einführung von Tier-X-Panzern sei die aktuelle Kennzeichnung für viele unübersichtlich.",
+   "quelle": "Reddit",
+   "url": "https://www.reddit.com/r/WorldofTanks/comments/1ya4r93/premium_tankreward_tank_confusion_should_finally/",
    "punkte": 300,
-   "kommentare": 87
+   "kommentare": 34
   },
   {
    "bereich": "Goa",
-   "titel": "Ärgernis über KI-generierte Artworks bei Psytrance-Releases",
-   "text": "Manche Hörer zeigen sich enttäuscht darüber, dass selbst in der kreativ geprägten Goa-Szene visuelle Kunst zunehmend durch KI ersetzt wird.",
+   "titel": "Diskussion über nüchterne Besuche von Goa-Festivals",
+   "text": "Teilnehmer berichten von ihren Erfahrungen, Psytrance-Partys komplett ohne Alkohol oder andere Rauschmittel zu besuchen. Viele empfinden die Musik und die Bewegung auch nüchtern als ausreichend berauschend.",
    "quelle": "Reddit",
-   "url": "https://www.reddit.com/r/psytrance/comments/1y58dxu/aigenerated_album_covers/",
-   "punkte": 118,
-   "kommentare": 121
+   "url": "https://www.reddit.com/r/psytrance/comments/1xy5swb/do_you_enjoy_psytrance_without_psychedelics_or/",
+   "punkte": 66,
+   "kommentare": 118
+  },
+  {
+   "bereich": "Goa",
+   "titel": "Begeisterung über Zenon Records und Dark Progressive",
+   "text": "Neuankömmlinge im Genre tauschen Empfehlungen für den typischen Sound des Zenon-Labels aus. Diskutiert wird, welche Künstler und Subgenres aus Übersee die stilprägenden Klangwelten am besten abbilden.",
+   "quelle": "Reddit",
+   "url": "https://www.reddit.com/r/psytrance/comments/1ydgesj/recently_discovered_zenon_and_completely_fell_in/",
+   "punkte": 53,
+   "kommentare": 59
   }
+ ],
+ "github": [
+  {
+   "titel": "wrong-nebula/sculta",
+   "text": "Eine extrem kompakte 3D-Modellierungs-Engine in Rust, die speziell für die Steuerung durch KI-Agenten über Kommandozeile oder Schnittstelle ausgelegt ist. Sie eignet sich als schlanke, automatisierbare Alternative zu schwerfälligen 3D-Programmen.",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "sterne": 29274,
+   "seit": "2026-12-02"
+  },
+  {
+   "titel": "walidboulanouar/freefall",
+   "text": "Ein Open-Source-Agent für macOS, der Bildschirminhalte analysiert und den Rechner per Sprachbefehl über beliebige KI-Modelle steuert. Das Projekt dient als freie Alternative zu proprietären Systemen zur Desktop-Automatisierung.",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "sterne": 13314,
+   "seit": "2026-12-15"
+  },
+  {
+   "titel": "LewisOrton/tailremote",
+   "text": "Ein minimalistischer Remote-Desktop-Dienst mit winzigem Host-Programm für Windows, macOS und Linux. Er ermöglicht direkte, extrem latenzarme Fernwartung und Desktop-Zugriffe über das lokale Netzwerk oder Tailscale.",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "sterne": 8327,
+   "seit": "2026-12-02"
+  }
+ ],
+ "github_gezeigt": [
+  "wrong-nebula/sculta",
+  "walidboulanouar/freefall",
+  "LewisOrton/tailremote"
  ]
 }

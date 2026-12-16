@@ -1,0 +1,6 @@
+material/
+*.wav
+*.mid
+*.mp4
+vorschau.png
+__pycache__/

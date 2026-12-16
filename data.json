@@ -59,6 +59,30 @@
  "news": [
   {
    "bereich": "KI",
+   "titel": "ChatGPT und Claude löschen Nutzerdaten oft nicht verlässlich",
+   "text": "Laut dem Benchmark MemCtrl setzen führende Chatbots Löschanfragen in bis zu 65 Prozent der Fälle nicht korrekt um. Ursache ist vor allem die Art der Speicherung und des Abrufs über verschiedene Chats hinweg.",
+   "quelle": "The Decoder",
+   "url": "https://the-decoder.de/chatgpt-und-claude-nutzen-persoenliche-daten-weiter-die-sie-vergessen-sollten/",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "KI",
+   "titel": "Deepseek V4.1 Flash führt Rangliste für Hacking-Aufgaben an",
+   "text": "Das neue Open-Weights-Modell meisterte in der Blackbox Arena 37 von 100 Sicherheitsaufgaben und übertraf damit teurere Konkurrenten. Mit rund einem Dollar pro Lösung erwies es sich zudem als besonders kostengünstig.",
+   "quelle": "The Decoder",
+   "url": "https://the-decoder.de/deepseeks-neues-ki-modell-hackt-besser-und-billiger-als-die-konkurrenz/",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "KI",
+   "titel": "GPT-6 Cyber passt Schadcode eigenständig im laufenden Betrieb an",
+   "text": "OpenAI hat an einer Server-Schwachstelle gezeigt, wie ein KI-Modell Exploits zur Laufzeit erfolgreich modifizieren kann. Während der ursprüngliche Angriffscode fehlschlug, passte die KI den Code jeweils passgenau an.",
+   "quelle": "ComputerBase",
+   "url": "https://www.computerbase.de/news/apps/weniger-zeit-fuer-patches-gpt-6-passt-schadcode-in-echtzeit-ans-zielsystem-an.100845/",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "KI",
    "titel": "Google Gemini steuert Rechner im Hintergrund",
    "text": "Die Mac-App von Google Gemini kann Aufgaben wie Webformulare oder Fotobearbeitung nun eigenständig im Hintergrund erledigen. Bildschirm und Maus bleiben währenddessen für den Nutzer frei bedienbar.",
    "quelle": "The Decoder",
@@ -74,27 +98,27 @@
    "seit": "2026-12-16"
   },
   {
-   "bereich": "KI",
-   "titel": "TSMC kündigt zweiten Fabrikcampus in den USA an",
-   "text": "Der Chiphersteller investiert zunächst 22,6 Milliarden US-Dollar in einen neuen Produktionsstandort im Bundesstaat Texas. Wie an anderen Standorten des Unternehmens üblich, könnten dort später weitere Werke folgen.",
-   "quelle": "ComputerBase",
-   "url": "https://www.computerbase.de/news/wirtschaft/nun-offiziell-tsmc-baut-zweiten-fabrikcampus-in-den-usa.100846/",
+   "bereich": "Spiele",
+   "titel": "World of Tanks verschenkt Panzer Tornrigg zu den Feiertagen",
+   "text": "Im Rahmen der Feiertags-Aktion können Spieler vom 18. Dezember bis zum 1. Januar ein Geschenkfahrzeug abholen. Vorgestellt wird der Panzer durch den diesjährigen Event-Botschafter Steve Buscemi.",
+   "quelle": "Steam",
+   "url": "https://store.steampowered.com/news/app/1407200/view/1852363463723949",
    "seit": "2026-12-16"
   },
   {
-   "bereich": "KI",
-   "titel": "OpenAI-KI legt Beweis für Beals Vermutung vor",
-   "text": "Das Papier ist vom 14. Dezember. Die Computerprüfung verlief laut einem MIT-Mathematiker fehlerfrei, eine Begutachtung durch Fachleute fehlt noch.",
-   "quelle": "The AI Rankings",
-   "url": "https://theairankings.com/daily/2026-12-16/",
+   "bereich": "Spiele",
+   "titel": "Gates of Hell erhält Hotfix gegen Absturzursachen",
+   "text": "Kurz nach dem jüngsten Versionssprung behebt das Update 1.069.0 Abstürze bei Videos in Tutorial-Missionen. Zudem wurden Konflikte bei der Tastenbelegung für Klettern und Munitionswechsel korrigiert.",
+   "quelle": "Steam",
+   "url": "https://store.steampowered.com/news/app/400750/view/1849458702694271",
    "seit": "2026-12-16"
   },
   {
-   "bereich": "KI",
-   "titel": "Google startet Musikmodell Lyria 4",
-   "text": "Seit 15. Dezember. Songs bis fünf Minuten, einzelne Abschnitte lassen sich nachträglich ändern.",
-   "quelle": "The AI Rankings",
-   "url": "https://theairankings.com/daily/2026-12-16/",
+   "bereich": "Spiele",
+   "titel": "Update 15.11 für World of Warships freigegeben",
+   "text": "Die Aktualisierung bringt neue Schiffe für den Festtagskonvoi sowie die Werft Ōta und die Karte Räuberbucht ins Spiel. Ergänzt wird das Paket durch eine historische Missionsreihe zu Pearl Harbor.",
+   "quelle": "Steam",
+   "url": "https://store.steampowered.com/news/app/552990/view/1851095567581313",
    "seit": "2026-12-16"
   },
   {
@@ -114,27 +138,11 @@
    "seit": "2026-12-16"
   },
   {
-   "bereich": "Spiele",
-   "titel": "World of Tanks startet festlichen Battle Pass",
-   "text": "Am 18. Dezember beginnt das Event Christmas Conspiracy rund um einen Fernseh-Magnaten und das Weihnachtsfest. Spieler können dabei durch Missionen thematische Belohnungen freischalten.",
-   "quelle": "Steam",
-   "url": "https://store.steampowered.com/news/app/1407200/view/1851729137129508",
-   "seit": "2026-12-16"
-  },
-  {
-   "bereich": "Spiele",
-   "titel": "World of Tanks: Holiday Ops läuft",
-   "text": "Noch bis 11. Januar. Wer alle 28 Tageskarten mit je zwei Aufträgen schafft, bekommt den Husky Freya gratis.",
-   "quelle": "Wargaming",
-   "url": "https://worldoftanks.eu/en/news/general-news/holiday-ops-2027-event-guide/",
-   "seit": "2026-12-16"
-  },
-  {
-   "bereich": "Spiele",
-   "titel": "Gates of Hell: Mods mit DLL-Dateien fliegen raus",
-   "text": "Der Workshop erlaubt sie nicht mehr. Das Studio hat im November eine Mod mit Rootkit und Trojaner entfernt. Prüfe, ob du Mods mit DLL-Dateien nutzt.",
-   "quelle": "Steam",
-   "url": "https://store.steampowered.com/news/app/400750/view/715668461242548712",
+   "bereich": "Goa",
+   "titel": "Trancentral stellt neue Mixe für Kalenderwoche 50 vor",
+   "text": "Die wöchentliche Zusammenstellung bietet DJ-Sets quer durch verschiedene Psytrance-Stilrichtungen. Vertreten sind unter anderem Aufnahmen von Liquid Soul, Ace Ventura und Talpa.",
+   "quelle": "Trancentral",
+   "url": "https://trancentral.tv/2026/12/psytrance-mixes-week-50-2026/",
    "seit": "2026-12-16"
   },
   {
@@ -167,14 +175,6 @@
    "text": "23. Juli bis 3. August in Ungarn. 12.500 Herbsttickets für je 220 €.",
    "quelle": "Ozora-Ticketshop",
    "url": "https://ticket.ozorafestival.eu/",
-   "seit": "2026-12-16"
-  },
-  {
-   "bereich": "Goa",
-   "titel": "Neues Album am 23. Dezember",
-   "text": "Random Records kündigt „Hallucinations Of The Buddy“ an.",
-   "quelle": "psytrance.com",
-   "url": "https://www.psytrance.com/style/goa/",
    "seit": "2026-12-16"
   }
  ],
@@ -363,46 +363,13 @@
    "bereich": "KI",
    "titel": "KI-Nachrichten",
    "text": "Viele Wochenübersichten schreiben voneinander ab. Sie zählen zusammen nur als eine Quelle."
-  },
-  {
-   "bereich": "",
-   "titel": "Quellen ohne Antwort",
-   "text": "last30days psytrance",
-   "auto": true
   }
  ],
  "stimmen": [
   {
-   "bereich": "Spiele",
-   "titel": "Wunsch nach Total-War-Kampagne in Gates of Hell",
-   "text": "In der Spielerschaft stößt eine Kampagnen-Modifikation auf großes Interesse, wirft aber Diskussionen über die optische Qualität mancher Modelle auf. Mehrere Spieler hoffen, dass Entwickler solche umfassenden Modi eines Tages offiziell integrieren.",
-   "quelle": "Reddit",
-   "url": "https://www.reddit.com/r/GatesOfHellOstfront/comments/1yi4vum/i_created_a_total_warlike_campaign_for_gates_of/",
-   "punkte": 410,
-   "kommentare": 37
-  },
-  {
-   "bereich": "Spiele",
-   "titel": "Kritik an Vernachlässigung niedrigerer Stufen in World of Tanks",
-   "text": "Spieler beklagen, dass der Fokus des Spiels fast ausschließlich auf den obersten Fahrzeugstufen liege. Mittlere Ränge seien durch bestimmte überlegene Fahrzeuge für viele kaum noch spielbar.",
-   "quelle": "Reddit",
-   "url": "https://www.reddit.com/r/WorldofTanks/comments/1yl37ne/ahh_if_only_there_was_a_way_to_get_people/",
-   "punkte": 0,
-   "kommentare": 60
-  },
-  {
-   "bereich": "Spiele",
-   "titel": "Debatte über den Einsatz von Premium-Munition in World of Tanks",
-   "text": "In der Community wird darüber diskutiert, wie oft der Einsatz teurer Spezialmunition wirklich erforderlich ist. Manche greifen auf bestimmten Panzern fast durchgehend dazu, während andere situativ zwischen den Geschossarten wechseln.",
-   "quelle": "Reddit",
-   "url": "https://www.reddit.com/r/WorldofTanks/comments/1yl61z6/approximately_what_percentage_of_shots_that_you/",
-   "punkte": 0,
-   "kommentare": 179
-  },
-  {
    "bereich": "KI",
-   "titel": "Sorge vor Verdrängung offener KI-Modelle",
-   "text": "Nutzer befürchten, dass neue politische Vorgaben vor allem großen Anbietern geschlossener Systeme nutzen könnten. Diskutiert wird, ob Gewichte offener Modelle zum Schutz im Ausland gehostet oder als Gemeingut deklariert werden sollten.",
+   "titel": "Sorge vor Einschränkungen für frei verfügbare KI-Modelle",
+   "text": "In Foren fürchten Nutzer ein mögliches Vorgehen von Regierungen und Großkonzernen gegen quelloffene Modellgewichte. Viele fordern, dass Entwickler ihre Modelle dauerhaft dezentral und unabhängig absichern sollten.",
    "quelle": "Hacker News",
    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
    "punkte": 987,
@@ -410,8 +377,8 @@
   },
   {
    "bereich": "KI",
-   "titel": "Frust über fehlenden Videospeicher für lokale KI-Modelle",
-   "text": "Bastler ärgern sich darüber, dass Grafikkarten für Privatanwender mit zu wenig Speicher ausgestattet werden. Dies erschwere es unnötig, moderne offene Sprachmodelle vollständig auf dem eigenen PC zu betreiben.",
+   "titel": "Kritik an mangelnder Hardware für lokale KI-Berechnungen",
+   "text": "Bastler beklagen, dass Grafikkartenhersteller den Markt für private Anwender vernachlässigen und so den lokalen Einsatz starker Sprachmodelle erschweren. Der Fokus auf Rechenzentren bremse bezahlbare Heim-Setups aus.",
    "quelle": "Hacker News",
    "url": "https://thedataexchange.media/pete-warden-moonshine/",
    "punkte": 274,
@@ -419,12 +386,66 @@
   },
   {
    "bereich": "KI",
-   "titel": "Diskussion über Videospiele als Beschäftigungstherapie",
-   "text": "Eine angebliche Aussage aus der KI-Branche sorgt für Redebedarf, wonach Videospiele Menschen nach künftigen Jobverlusten durch KI ablenken könnten. In Foren wird bezweifelt, dass virtuelle Welten den Verlust realer Perspektiven ausgleichen können.",
+   "titel": "Reaktionen auf autonome Computersteuerung durch KI",
+   "text": "Die direkte Ausführung von Aufgaben auf Betriebssystemebene per Spracheingabe stößt auf reges Interesse. Diskutiert wird vor allem das Zusammenspiel mit bestehenden Schnittstellen und Programmen.",
    "quelle": "Reddit",
-   "url": "https://www.reddit.com/r/artificial/comments/1y2z1kc/dario_amodei_reportedly_suggested_video_games/",
-   "punkte": 631,
-   "kommentare": 229
+   "url": "https://www.reddit.com/r/artificial/comments/1ykxf6o/openai_demonstrates_realtime_ai_computer_use_with/",
+   "punkte": 188,
+   "kommentare": 58
+  },
+  {
+   "bereich": "Spiele",
+   "titel": "Lob für strategische Überbau-Kampagne in Gates of Hell",
+   "text": "Spieler zeigen sich angetan von einer Modifikation, die rundenbasierte Truppenbewegungen auf einer Strategiekarte mit Taktikgefechten verbindet. Das Konzept erinnert viele an klassische Globalstrategiespiele.",
+   "quelle": "Reddit",
+   "url": "https://www.reddit.com/r/GatesOfHellOstfront/comments/1yi4vum/i_created_a_total_warlike_campaign_for_gates_of/",
+   "punkte": 410,
+   "kommentare": 37
+  },
+  {
+   "bereich": "Spiele",
+   "titel": "Debatte über die richtige Balance bei Nachschubmechaniken",
+   "text": "Community-Mitglieder tauschen sich darüber aus, wie tiefgreifend Logistikketten in Strategiespielen simuliert werden sollten. Ein zu hoher Verwaltungsaufwand drohe den Spielfluss zu stören.",
+   "quelle": "Reddit",
+   "url": "https://www.reddit.com/r/GatesOfHellOstfront/comments/1yg5s21/hearts_of_conquest_showcase_supplychainmanagement/",
+   "punkte": 327,
+   "kommentare": 43
+  },
+  {
+   "bereich": "Spiele",
+   "titel": "Wunsch nach eindeutiger Unterscheidung spezieller Fahrzeuge",
+   "text": "In Panzerspielen fordern manche Teilnehmer klarere Markierungen zwischen Belohnungsfahrzeugen und regulären Premium-Panzern. Das Fehlen eindeutiger Kennzeichnungen sorge im Spielbetrieb regelmäßig für Verwirrung.",
+   "quelle": "Reddit",
+   "url": "https://www.reddit.com/r/WorldofTanks/comments/1ya4r93/premium_tankreward_tank_confusion_should_finally/",
+   "punkte": 300,
+   "kommentare": 34
+  },
+  {
+   "bereich": "Goa",
+   "titel": "Erfahrungsaustausch über Nüchternheit in der Psytrance-Szene",
+   "text": "Besucher von Partys diskutieren darüber, wie intensiv elektronische Musik ohne Rauschmittel erlebt wird. Viele betonen, dass treibende Rhythmen und Atmosphäre auch vollkommen nüchtern begeistern.",
+   "quelle": "Reddit",
+   "url": "https://www.reddit.com/r/psytrance/comments/1xy5swb/do_you_enjoy_psytrance_without_psychedelics_or/",
+   "punkte": 66,
+   "kommentare": 118
+  },
+  {
+   "bereich": "Goa",
+   "titel": "Diskussion über den musikalischen Einfluss von Zenon Records",
+   "text": "Fans beraten über die Vielfalt innerhalb des progressiven Psytrance und suchen nach klanglichen Alternativen zum dominierenden Label-Sound. Genannt werden dabei vor allem ältere Veröffentlichungen aus Brasilien.",
+   "quelle": "Reddit",
+   "url": "https://www.reddit.com/r/psytrance/comments/1ydgesj/recently_discovered_zenon_and_completely_fell_in/",
+   "punkte": 53,
+   "kommentare": 59
+  },
+  {
+   "bereich": "Goa",
+   "titel": "Zuspruch für kleine Geschenke auf Psytrance-Festivals",
+   "text": "Das unentgeltliche Verteilen von handgefertigten Schmuckstücken stößt auf Begeisterung. Solche Gesten ohne kommerziellen Hintergrund spiegeln für viele den ursprünglichen Gemeinschaftssinn der Szene wider.",
+   "quelle": "Reddit",
+   "url": "https://www.reddit.com/r/psytrance/comments/1yf68t3/handmade_jewelry_for_psytrance_festivals/",
+   "punkte": 49,
+   "kommentare": 12
   }
  ]
 }

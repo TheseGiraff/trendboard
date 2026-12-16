@@ -1,0 +1,430 @@
+{
+ "stand": "2026-12-16",
+ "prognosen": [
+  {
+   "bereich": "Spiele",
+   "prozent": 85,
+   "pruefdatum": "2027-01-14",
+   "titel": "World of Warships 16.0 startet in Europa am 14. Januar",
+   "dafuer": "Der Termin steht in einem Fan-Kalender, Wargaming hat das Update als Auftakt für 2027 angekündigt.",
+   "dagegen": "Das Update könnte kurzfristig verschoben werden.",
+   "status": "offen"
+  },
+  {
+   "bereich": "Spiele",
+   "prozent": 80,
+   "pruefdatum": "2027-01-31",
+   "titel": "Steam-Seite von „First to Fight“ (Gates of Hell, Polen) ist bis Ende Januar online",
+   "dafuer": "Das Studio schrieb am 14. November „in den nächsten Wochen“.",
+   "dagegen": "Ich habe noch keinen Beleg gefunden, dass sie da ist.",
+   "status": "offen"
+  },
+  {
+   "bereich": "KI",
+   "prozent": 75,
+   "pruefdatum": "2027-01-31",
+   "titel": "Im Januar erscheinen mindestens 10 neue KI-Modelle",
+   "dafuer": "ArtificialWatch zählte in den letzten 30 Tagen 14. Dieselbe Zählung gilt für die Prüfung.",
+   "dagegen": "Nach den Feiertagen kann es ruhiger sein.",
+   "status": "offen"
+  },
+  {
+   "bereich": "Goa",
+   "prozent": 55,
+   "pruefdatum": "2027-02-28",
+   "titel": "Die VooV nennt bis Ende Februar erste Acts für 2027",
+   "dafuer": "Der Vorverkauf läuft, Namen fehlen noch.",
+   "dagegen": "Wie früh sie sonst kommen, ist nicht geprüft. Daher nah an 50 %.",
+   "status": "offen"
+  },
+  {
+   "bereich": "KI",
+   "prozent": 85,
+   "pruefdatum": "2027-03-31",
+   "titel": "32 GB DDR5-6000 kosten Ende März noch mindestens 400 €",
+   "dafuer": "Anfang Dezember waren es ab 470 €. TrendForce erwartet im ersten Quartal weiter steigende Vertragspreise.",
+   "dagegen": "Die Chip-Spotpreise fallen seit fünf Wochen.",
+   "status": "offen"
+  },
+  {
+   "bereich": "Spiele",
+   "prozent": 65,
+   "pruefdatum": "2027-06-30",
+   "titel": "„First to Fight“ erscheint bis Ende Juni",
+   "dafuer": "Die Arbeit läuft seit Monaten.",
+   "dagegen": "Es gibt keinen Termin, und der DLC hängt am großen Content Update 7.",
+   "status": "offen"
+  }
+ ],
+ "news": [
+  {
+   "bereich": "KI",
+   "titel": "Google Gemini steuert Rechner im Hintergrund",
+   "text": "Die Mac-App von Google Gemini kann Aufgaben wie Webformulare oder Fotobearbeitung nun eigenständig im Hintergrund erledigen. Bildschirm und Maus bleiben währenddessen für den Nutzer frei bedienbar.",
+   "quelle": "The Decoder",
+   "url": "https://the-decoder.de/googles-antwort-auf-openai-gemini-steuert-den-computer-jetzt-eigenstaendig-im-hintergrund66681-2/",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "KI",
+   "titel": "Microsoft streicht BIOS-Unterstützung in künftigen Windows-Versionen",
+   "text": "In kommenden Versionen von Windows 11 und Windows Server entfallen das klassische BIOS sowie der CSM-Kompatibilitätsmodus. Entsprechende Systeme erhalten ab Januar 2027 keine neuen Vorabversionen mehr.",
+   "quelle": "ComputerBase",
+   "url": "https://www.computerbase.de/news/betriebssysteme/sicherheit-beim-startvorgang-microsoft-streicht-legacy-bios-aus-windows-11-und-server.100843/",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "KI",
+   "titel": "TSMC kündigt zweiten Fabrikcampus in den USA an",
+   "text": "Der Chiphersteller investiert zunächst 22,6 Milliarden US-Dollar in einen neuen Produktionsstandort im Bundesstaat Texas. Wie an anderen Standorten des Unternehmens üblich, könnten dort später weitere Werke folgen.",
+   "quelle": "ComputerBase",
+   "url": "https://www.computerbase.de/news/wirtschaft/nun-offiziell-tsmc-baut-zweiten-fabrikcampus-in-den-usa.100846/",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "KI",
+   "titel": "OpenAI-KI legt Beweis für Beals Vermutung vor",
+   "text": "Das Papier ist vom 14. Dezember. Die Computerprüfung verlief laut einem MIT-Mathematiker fehlerfrei, eine Begutachtung durch Fachleute fehlt noch.",
+   "quelle": "The AI Rankings",
+   "url": "https://theairankings.com/daily/2026-12-16/",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "KI",
+   "titel": "Google startet Musikmodell Lyria 4",
+   "text": "Seit 15. Dezember. Songs bis fünf Minuten, einzelne Abschnitte lassen sich nachträglich ändern.",
+   "quelle": "The AI Rankings",
+   "url": "https://theairankings.com/daily/2026-12-16/",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "Spiele",
+   "titel": "Workers & Resources: Weltraum-Erweiterung veröffentlicht",
+   "text": "Das DLC Space Program für Workers & Resources: Soviet Republic ist erschienen und ermöglicht den Aufbau eines Raumfahrtprogramms. Zum Verkaufsstart wird die Erweiterung mit einem Rabatt angeboten.",
+   "quelle": "Steam",
+   "url": "https://store.steampowered.com/news/app/784150/view/1849827110442609",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "Spiele",
+   "titel": "Gates of Hell: Update 71 bringt Balancing und Optimierungen",
+   "text": "Patch 1.068.0 verringert das benötigte Datenvolumen im Mehrspielermodus und passt die Geschütz-Flugbahnen von Unterstützungswaffen an. Außerdem erhalten britische Fahrzeuge in Airborne-Missionen eigene Besatzungen.",
+   "quelle": "Steam",
+   "url": "https://store.steampowered.com/news/app/400750/view/1849458702690494",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "Spiele",
+   "titel": "World of Tanks startet festlichen Battle Pass",
+   "text": "Am 18. Dezember beginnt das Event Christmas Conspiracy rund um einen Fernseh-Magnaten und das Weihnachtsfest. Spieler können dabei durch Missionen thematische Belohnungen freischalten.",
+   "quelle": "Steam",
+   "url": "https://store.steampowered.com/news/app/1407200/view/1851729137129508",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "Spiele",
+   "titel": "World of Tanks: Holiday Ops läuft",
+   "text": "Noch bis 11. Januar. Wer alle 28 Tageskarten mit je zwei Aufträgen schafft, bekommt den Husky Freya gratis.",
+   "quelle": "Wargaming",
+   "url": "https://worldoftanks.eu/en/news/general-news/holiday-ops-2027-event-guide/",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "Spiele",
+   "titel": "Gates of Hell: Mods mit DLL-Dateien fliegen raus",
+   "text": "Der Workshop erlaubt sie nicht mehr. Das Studio hat im November eine Mod mit Rootkit und Trojaner entfernt. Prüfe, ob du Mods mit DLL-Dateien nutzt.",
+   "quelle": "Steam",
+   "url": "https://store.steampowered.com/news/app/400750/view/715668461242548712",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "Goa",
+   "titel": "Mystic veröffentlicht zweites Album „Dive Into Trance“",
+   "text": "Das Psytrance-Projekt Mystic hat sein zweites Studioalbum herausgebracht. Begleitend zur Veröffentlichung sprach der Künstler in einem Interview über seinen Werdegang und die Entstehung der Musik.",
+   "quelle": "Trancentral",
+   "url": "https://trancentral.tv/2026/12/mystic-dive-into-trance-new-album-interview/",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "Goa",
+   "titel": "Neue Psytrance-Releases Mitte Dezember",
+   "text": "Zu den Neuerscheinungen der Woche gehören ein Remix von Alpha Portal und Burn In Noise sowie eine neue EP des Projekts Lemurians. Auch Labels wie Iboga Records brachten frische Stücke heraus.",
+   "quelle": "Trancentral",
+   "url": "https://trancentral.tv/2026/12/trancentral-weekly-new-psytrance-releases-15-12-2026/",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "Goa",
+   "titel": "VooV 2027 steht",
+   "text": "16. bis 19. Juli in Putlitz. Frühbucher laut mehreren Seiten ab 165 €, Line-up noch offen.",
+   "quelle": "Festivalhopper",
+   "url": "https://www.festivalhopper.de/festival/voov-experience-2027",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "Goa",
+   "titel": "Ozora 2027 ist im Verkauf",
+   "text": "23. Juli bis 3. August in Ungarn. 12.500 Herbsttickets für je 220 €.",
+   "quelle": "Ozora-Ticketshop",
+   "url": "https://ticket.ozorafestival.eu/",
+   "seit": "2026-12-16"
+  },
+  {
+   "bereich": "Goa",
+   "titel": "Neues Album am 23. Dezember",
+   "text": "Random Records kündigt „Hallucinations Of The Buddy“ an.",
+   "quelle": "psytrance.com",
+   "url": "https://www.psytrance.com/style/goa/",
+   "seit": "2026-12-16"
+  }
+ ],
+ "termine": [
+  {
+   "bereich": "Spiele",
+   "datum": "2026-12-17",
+   "zeit": "19 Uhr",
+   "titel": "Steam Winter Sale startet, läuft bis 4. Januar",
+   "quelle": "Valve",
+   "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2026-12-18",
+   "zeit": "23 Uhr",
+   "titel": "I Love Proggy, Hamburg",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/de/party/i-love-proggy/118842"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2026-12-19",
+   "zeit": "20:30 Uhr",
+   "titel": "shut up & dance, 48 hrs wintersolstice, Hannover",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/de/party/shut-up-dance-48-hrs-wintersolstice/116695"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2026-12-19",
+   "zeit": "22 Uhr",
+   "titel": "Psy-Spirits 2026, Hamburg",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/de/party/psy-spirits-2026/118536"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2026-12-20",
+   "zeit": "",
+   "titel": "HippieTrance bei Nürnberg: Herbstpreis 149 € endet",
+   "quelle": "Veranstalter",
+   "url": "https://hippietrance.com/"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2026-12-25",
+   "zeit": "22 Uhr",
+   "titel": "Parivara X-Mas Labelnight, Oldenburg",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/de/party/parivara-x-mas-labelnight-25122026/118869"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2026-12-26",
+   "zeit": "21 Uhr",
+   "titel": "Midnight Sun, Weihnachtstanz, Hamburg",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/de/party/midnight-sun-2026-weihnachtstanz/118636"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2026-12-26",
+   "zeit": "21:30 Uhr",
+   "titel": "The Next Chapter, Winterberg",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/party/the-next-chapter/118775"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2026-12-31",
+   "zeit": "22 Uhr",
+   "titel": "Psychedelic Nation, Silvester im Docks, Hamburg",
+   "quelle": "Was geht in Hamburg",
+   "url": "https://www.wasgehtinhamburg.de/suche.php?tag=goa"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2026-12-31",
+   "zeit": "23 Uhr",
+   "titel": "Silvestika, Waldfrieden on Tour, Bielefeld",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/de/party/?saAtt%5Bgeoloc%5D=Hannover&saAtt%5Bradius%5D=100&saAtt%5Bgeolat%5D=52.4&saAtt%5Bgeolon%5D=9.7"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2026-12-31",
+   "zeit": "19 Uhr",
+   "titel": "KNAX DREAMS / THE SILVESTER SIMULATION, Loxstedt",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/party/knax-dreams-the-silvester-simulation/118819"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2027-01-09",
+   "zeit": "22 Uhr",
+   "titel": "Goa Galaxy - Ice Dimension w/ LS Dirty, Hamburg",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/party/goa-galaxy-ice-dimension-w-ls-dirty/118677"
+  },
+  {
+   "bereich": "Spiele",
+   "datum": "2027-01-11",
+   "zeit": "7 Uhr",
+   "titel": "World of Tanks: Holiday Ops endet",
+   "quelle": "Wargaming",
+   "url": "https://worldoftanks.eu/en/news/general-news/holiday-ops-2027-event-guide/"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2027-01-16",
+   "zeit": "",
+   "titel": "Empire of Goa 2027, Hamburg",
+   "quelle": "Was geht in Hamburg",
+   "url": "https://www.wasgehtinhamburg.de/suche.php?tag=goa"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2027-01-23",
+   "zeit": "23 Uhr",
+   "titel": "PSY Floorest*****, Hamburg",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/party/psy-floorest/118646"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2027-01-30",
+   "zeit": "22 Uhr",
+   "titel": "SPIRIT OF GOA 2027 - The last dance, Hamburg",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/party/spirit-of-goa-2027-the-last-dance/118279"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2027-02-05",
+   "zeit": "22 Uhr",
+   "titel": "Psy High, Hamburg",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/party/psy-high/118583"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2027-02-05",
+   "zeit": "23 Uhr",
+   "titel": "Psychedelic Injection 5 / Hypnotic Pulse Edition, Hamburg",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/party/psychedelic-injection-5-hypnotic-pulse-edition/118655"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2027-02-06",
+   "zeit": "22 Uhr",
+   "titel": "Roots of Darkness, Hamburg",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/party/roots-of-darkness/118900"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2027-02-13",
+   "zeit": "22 Uhr",
+   "titel": "FABIO & MOON - Not Like The Otherz - Revival, Hamburg",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/party/fabio-moon-not-like-the-otherz-revival/118281"
+  },
+  {
+   "bereich": "Goa",
+   "datum": "2027-03-26",
+   "zeit": "22 Uhr",
+   "titel": "shut up & dance, Hannover",
+   "quelle": "Goabase",
+   "url": "https://www.goabase.net/de/party/?saAtt%5Bgeoloc%5D=Hannover&saAtt%5Bradius%5D=100&saAtt%5Bgeolat%5D=52.4&saAtt%5Bgeolon%5D=9.7"
+  }
+ ],
+ "klaeren": [
+  {
+   "bereich": "Spiele",
+   "titel": "Steam-Seite von „First to Fight“",
+   "text": "Devblog 167 nennt keinen Erscheinungstermin. Meldungen des Studios nach dem 16. November waren nicht abrufbar, die Seite könnte also schon online sein."
+  },
+  {
+   "bereich": "Goa",
+   "titel": "VooV-Preis",
+   "text": "Einmal 155 €, mehrfach 165 €. Vor dem Kauf im offiziellen Ticketshop prüfen."
+  },
+  {
+   "bereich": "KI",
+   "titel": "KI-Nachrichten",
+   "text": "Viele Wochenübersichten schreiben voneinander ab. Sie zählen zusammen nur als eine Quelle."
+  },
+  {
+   "bereich": "",
+   "titel": "Quellen ohne Antwort",
+   "text": "last30days psytrance",
+   "auto": true
+  }
+ ],
+ "stimmen": [
+  {
+   "bereich": "Spiele",
+   "titel": "Wunsch nach Total-War-Kampagne in Gates of Hell",
+   "text": "In der Spielerschaft stößt eine Kampagnen-Modifikation auf großes Interesse, wirft aber Diskussionen über die optische Qualität mancher Modelle auf. Mehrere Spieler hoffen, dass Entwickler solche umfassenden Modi eines Tages offiziell integrieren.",
+   "quelle": "Reddit",
+   "url": "https://www.reddit.com/r/GatesOfHellOstfront/comments/1yi4vum/i_created_a_total_warlike_campaign_for_gates_of/",
+   "punkte": 410,
+   "kommentare": 37
+  },
+  {
+   "bereich": "Spiele",
+   "titel": "Kritik an Vernachlässigung niedrigerer Stufen in World of Tanks",
+   "text": "Spieler beklagen, dass der Fokus des Spiels fast ausschließlich auf den obersten Fahrzeugstufen liege. Mittlere Ränge seien durch bestimmte überlegene Fahrzeuge für viele kaum noch spielbar.",
+   "quelle": "Reddit",
+   "url": "https://www.reddit.com/r/WorldofTanks/comments/1yl37ne/ahh_if_only_there_was_a_way_to_get_people/",
+   "punkte": 0,
+   "kommentare": 60
+  },
+  {
+   "bereich": "Spiele",
+   "titel": "Debatte über den Einsatz von Premium-Munition in World of Tanks",
+   "text": "In der Community wird darüber diskutiert, wie oft der Einsatz teurer Spezialmunition wirklich erforderlich ist. Manche greifen auf bestimmten Panzern fast durchgehend dazu, während andere situativ zwischen den Geschossarten wechseln.",
+   "quelle": "Reddit",
+   "url": "https://www.reddit.com/r/WorldofTanks/comments/1yl61z6/approximately_what_percentage_of_shots_that_you/",
+   "punkte": 0,
+   "kommentare": 179
+  },
+  {
+   "bereich": "KI",
+   "titel": "Sorge vor Verdrängung offener KI-Modelle",
+   "text": "Nutzer befürchten, dass neue politische Vorgaben vor allem großen Anbietern geschlossener Systeme nutzen könnten. Diskutiert wird, ob Gewichte offener Modelle zum Schutz im Ausland gehostet oder als Gemeingut deklariert werden sollten.",
+   "quelle": "Hacker News",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "punkte": 987,
+   "kommentare": 0
+  },
+  {
+   "bereich": "KI",
+   "titel": "Frust über fehlenden Videospeicher für lokale KI-Modelle",
+   "text": "Bastler ärgern sich darüber, dass Grafikkarten für Privatanwender mit zu wenig Speicher ausgestattet werden. Dies erschwere es unnötig, moderne offene Sprachmodelle vollständig auf dem eigenen PC zu betreiben.",
+   "quelle": "Hacker News",
+   "url": "https://thedataexchange.media/pete-warden-moonshine/",
+   "punkte": 274,
+   "kommentare": 0
+  },
+  {
+   "bereich": "KI",
+   "titel": "Diskussion über Videospiele als Beschäftigungstherapie",
+   "text": "Eine angebliche Aussage aus der KI-Branche sorgt für Redebedarf, wonach Videospiele Menschen nach künftigen Jobverlusten durch KI ablenken könnten. In Foren wird bezweifelt, dass virtuelle Welten den Verlust realer Perspektiven ausgleichen können.",
+   "quelle": "Reddit",
+   "url": "https://www.reddit.com/r/artificial/comments/1y2z1kc/dario_amodei_reportedly_suggested_video_games/",
+   "punkte": 631,
+   "kommentare": 229
+  }
+ ]
+}

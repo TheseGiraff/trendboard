@@ -1,0 +1,58 @@
+name: Trendboard täglich
+on:
+  schedule:
+    - cron: "42 3 * * *" # 4:42 Uhr im Winter, 5:42 Uhr im Sommer
+  workflow_dispatch:
+concurrency: trendboard
+permissions: {}
+jobs:
+  sammeln: # ohne Schlüssel und ohne Schreibrecht, weil hier fremder Code läuft
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: mvanhorn/last30days-skill
+          ref: 736e2ea715d52645f14542f448980166d49d5a05 # geprüfte Version 4.10.0
+          path: last30days
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: python agenten/sammeln.py
+        env:
+          LAST30DAYS: ${{ github.workspace }}/last30days/skills/last30days/scripts/last30days.py
+      - uses: actions/upload-artifact@v5
+        with:
+          name: eingang
+          path: eingang.json
+          retention-days: 7
+  auswerten:
+    needs: sammeln
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - uses: actions/download-artifact@v6
+        with:
+          name: eingang
+      - run: python agenten/auswerten.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Board speichern
+        run: |
+          git config user.name "Trendboard-Agenten"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet || git commit -m "Board vom $(TZ=Europe/Berlin date +%d.%m.%Y)"
+          git push

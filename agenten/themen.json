@@ -1,0 +1,16 @@
+{
+ "steam": {"400750": "Gates of Hell", "1407200": "World of Tanks", "552990": "World of Warships", "494840": "UBOAT", "784150": "Workers & Resources"},
+ "feeds": [
+  {"bereich": "KI", "quelle": "The Decoder", "url": "https://the-decoder.de/feed/"},
+  {"bereich": "KI", "quelle": "ComputerBase", "url": "https://www.computerbase.de/rss/news.xml"},
+  {"bereich": "KI", "quelle": "heise", "url": "https://www.heise.de/rss/heise-atom.xml"},
+  {"bereich": "Goa", "quelle": "Trancentral", "url": "https://trancentral.tv/feed/"}
+ ],
+ "goabase": {"lat": 52.375, "lon": 9.732, "km": 190},
+ "leute": [
+  {"bereich": "Spiele", "thema": "Gates of Hell Ostfront", "quellen": "reddit", "subreddits": "GatesOfHellOstfront,CallToArms"},
+  {"bereich": "Spiele", "thema": "World of Tanks", "quellen": "reddit", "subreddits": "WorldofTanks"},
+  {"bereich": "Goa", "thema": "psytrance", "quellen": "reddit", "subreddits": "psytrance"},
+  {"bereich": "KI", "thema": "new AI models", "quellen": "reddit,hackernews,polymarket", "subreddits": "LocalLLaMA,artificial"}
+ ]
+}

@@ -15,6 +15,7 @@ Aufgaben:
 2. stimmen: je Bereich höchstens 3 Themen, über die Leute gerade reden, nur aus Stücken mit art "stimme". Als Meinung wiedergeben, nie als Tatsache. Keine Namen von Privatpersonen.
 3. geprueft: Für offene Prognosen nur dann ein Ergebnis melden, wenn ein Stück mit art "fakt" es eindeutig belegt.
 4. prognose: höchstens eine neue, nur bei gutem Anlass, sonst weglassen. Eindeutig prüfbar, mit Datum in 14 bis 180 Tagen. Keine Aktien, Wetten, Wahlen oder Privatpersonen. Berücksichtige die bisherige Trefferquote.
+5. github: die 3 spannendsten neuen Projekte aus Stücken mit art "github", nichts aus "github_schon_gezeigt". Für einen technisch interessierten Laien in 1 bis 2 Sätzen: Was macht es, wofür könnte man es brauchen? Nur, was in der Beschreibung steht. Auslassen: Hacking, Cheats, Raubkopien, Krypto, Trading, reine Linksammlungen, unklare Beschreibungen.
 
 Stil: Deutsch mit normalen Umlauten, kurz und klar, eigene Worte statt Übernahmen. Titel höchstens 70 Zeichen, Text höchstens 2 Sätze. Keine Floskeln. Nur behaupten, was im Stück steht."""
 
@@ -23,9 +24,10 @@ def feld(**k):
     return dict(type="OBJECT", properties={a: dict(type=b) for a, b in k.items()}, required=list(k))
 
 
-SCHEMA = dict(type="OBJECT", required=["news", "stimmen", "geprueft"], properties=dict(
+SCHEMA = dict(type="OBJECT", required=["news", "stimmen", "geprueft", "github"], properties=dict(
     news=dict(type="ARRAY", items=feld(id="STRING", titel="STRING", text="STRING")),
     stimmen=dict(type="ARRAY", items=feld(id="STRING", titel="STRING", text="STRING")),
+    github=dict(type="ARRAY", items=feld(id="STRING", text="STRING")),
     geprueft=dict(type="ARRAY", items=feld(nr="INTEGER", eingetroffen="BOOLEAN", id="STRING")),
     prognose=feld(bereich="STRING", titel="STRING", prozent="INTEGER", pruefdatum="STRING", dafuer="STRING", dagegen="STRING")))
 
@@ -96,6 +98,16 @@ def einbauen(d, ein, a, heute=HEUTE):
             if s and sum(n["bereich"] == s["bereich"] for n in d["stimmen"]) < 3 and s["url"] not in {n["url"] for n in d["stimmen"]}:
                 d["stimmen"].append(dict(bereich=s["bereich"], titel=kurz(x["titel"], 90), text=kurz(x["text"], 260), quelle=s["quelle"], url=s["url"],
                                          punkte=int(s.get("punkte") or 0), kommentare=int(s.get("kommentare") or 0)))
+    if any(x["art"] == "github" for x in ein["stuecke"]):
+        gezeigt = d.get("github_gezeigt", [])
+        funde = []
+        for x in a.get("github", []):
+            s = fakt(x.get("id"), "github")
+            if s and s["titel"] not in gezeigt and s["url"] not in {f["url"] for f in funde} and len(funde) < 3:
+                funde.append(dict(titel=s["titel"], text=kurz(x["text"], 260), url=s["url"], sterne=int(s.get("punkte") or 0), seit=s["datum"]))
+        if funde:
+            d["github"] = funde
+            d["github_gezeigt"] = (gezeigt + [f["titel"] for f in funde])[-90:]
     p = a.get("prognose")
     try:
         if p and p["bereich"] in BEREICHE and 5 <= p["prozent"] <= 95 and 14 <= (dt.date.fromisoformat(p["pruefdatum"]) - heute).days <= 180 \
@@ -129,6 +141,7 @@ if __name__ == "__main__":
     fertig = [p for p in d["prognosen"] if p["status"] != "offen"]
     wunsch = pathlib.Path("agenten/wuensche.md").read_text("utf-8").splitlines()[2:]
     frage = json.dumps(dict(heute=HEUTE.isoformat(), wuensche=[w for w in wunsch if w.strip()][:30],
+        github_schon_gezeigt=d.get("github_gezeigt", []),
         schon_auf_dem_board=[n["titel"] for n in d["news"]],
         offene_prognosen=[dict(nr=i, titel=p["titel"], pruefdatum=p["pruefdatum"]) for i, p in enumerate(p for p in d["prognosen"] if p["status"] == "offen")],
         bisherige_prognosen=[dict(titel=p["titel"], prozent=p["prozent"], ergebnis=p["status"]) for p in fertig[-40:]],

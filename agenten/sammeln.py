@@ -87,6 +87,18 @@ def goabase():
     return len(partys)
 
 
+def github():
+    """Neue Projekte der letzten 30 Tage mit den meisten Sternen."""
+    seit = (HEUTE - dt.timedelta(days=30)).date().isoformat()
+    d = json.loads(hol(f"https://api.github.com/search/repositories?q=created:%3E{seit}+stars:%3E300&sort=stars&order=desc&per_page=25"))
+    n = 0
+    for x in d["items"]:
+        if x.get("description") and not x.get("fork") and not x.get("archived"):
+            dazu("KI", "github", x["full_name"], x["description"], "GitHub", x["html_url"], x["created_at"][:10], punkte=x["stargazers_count"])
+            n += 1
+    return n
+
+
 def leute(l):
     skript = os.environ.get("LAST30DAYS")
     if not skript:
@@ -117,6 +129,7 @@ if __name__ == "__main__":
     for f in T["feeds"]:
         versuch(f["quelle"], lambda: feed(f))
     versuch("Goabase", goabase)
+    versuch("GitHub-Trends", github)
     for l in T["leute"]:
         versuch("last30days " + l["thema"], lambda: leute(l))
     pathlib.Path("eingang.json").write_text(json.dumps(dict(stuecke=stuecke, partys=partys, status=status), ensure_ascii=False, indent=1), "utf-8")

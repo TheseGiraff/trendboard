@@ -54,9 +54,26 @@
    "dafuer": "Die Arbeit läuft seit Monaten.",
    "dagegen": "Es gibt keinen Termin, und der DLC hängt am großen Content Update 7.",
    "status": "offen"
+  },
+  {
+   "bereich": "KI",
+   "prozent": 85,
+   "pruefdatum": "2027-01-31",
+   "titel": "AMD erhöht Grafikkartenpreise im Januar 2027 spürbar",
+   "dafuer": "Berichte belegen die Ankündigung von AMD gegenüber den Board-Partnern für den Jahresbeginn.",
+   "dagegen": "Kurzfristige Preiskorrekturen oder Rabatte der Händler könnten den Effekt abmildern.",
+   "status": "offen"
   }
  ],
  "news": [
+  {
+   "bereich": "KI",
+   "titel": "Steigende Speicherpreise: AMD verteuert GPUs und GDDR6",
+   "text": "Ab Januar 2027 verlangt AMD mehr Geld von seinen Partnern für Radeon-Chips und Grafikspeicher. Besonders GDDR6-VRAM verteuert sich um rund 20 Prozent.",
+   "quelle": "ComputerBase",
+   "url": "https://www.computerbase.de/news/grafikkarten/steigende-kosten-fuer-grafikspeicher-amd-soll-gpus-und-gddr6-bei-radeon-grafikkarten-verteuern.100847/",
+   "seit": "2026-12-16"
+  },
   {
    "bereich": "KI",
    "titel": "ChatGPT und Claude löschen Nutzerdaten oft nicht verlässlich",
@@ -87,14 +104,6 @@
    "text": "Die Mac-App von Google Gemini kann Aufgaben wie Webformulare oder Fotobearbeitung nun eigenständig im Hintergrund erledigen. Bildschirm und Maus bleiben währenddessen für den Nutzer frei bedienbar.",
    "quelle": "The Decoder",
    "url": "https://the-decoder.de/googles-antwort-auf-openai-gemini-steuert-den-computer-jetzt-eigenstaendig-im-hintergrund66681-2/",
-   "seit": "2026-12-16"
-  },
-  {
-   "bereich": "KI",
-   "titel": "Microsoft streicht BIOS-Unterstützung in künftigen Windows-Versionen",
-   "text": "In kommenden Versionen von Windows 11 und Windows Server entfallen das klassische BIOS sowie der CSM-Kompatibilitätsmodus. Entsprechende Systeme erhalten ab Januar 2027 keine neuen Vorabversionen mehr.",
-   "quelle": "ComputerBase",
-   "url": "https://www.computerbase.de/news/betriebssysteme/sicherheit-beim-startvorgang-microsoft-streicht-legacy-bios-aus-windows-11-und-server.100843/",
    "seit": "2026-12-16"
   },
   {
@@ -368,84 +377,30 @@
  "stimmen": [
   {
    "bereich": "KI",
-   "titel": "Sorge vor Einschränkungen für frei verfügbare KI-Modelle",
-   "text": "In Foren fürchten Nutzer ein mögliches Vorgehen von Regierungen und Großkonzernen gegen quelloffene Modellgewichte. Viele fordern, dass Entwickler ihre Modelle dauerhaft dezentral und unabhängig absichern sollten.",
+   "titel": "Sorge vor Verdrängung offener KI-Modelle",
+   "text": "Einige Beobachter befürchten, dass staatliche und kommerzielle Stellen offene KI-Gewichte einschränken könnten, um proprietäre Superkonzerne zu stützen.",
    "quelle": "Hacker News",
    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
    "punkte": 987,
    "kommentare": 0
   },
   {
-   "bereich": "KI",
-   "titel": "Kritik an mangelnder Hardware für lokale KI-Berechnungen",
-   "text": "Bastler beklagen, dass Grafikkartenhersteller den Markt für private Anwender vernachlässigen und so den lokalen Einsatz starker Sprachmodelle erschweren. Der Fokus auf Rechenzentren bremse bezahlbare Heim-Setups aus.",
-   "quelle": "Hacker News",
-   "url": "https://thedataexchange.media/pete-warden-moonshine/",
-   "punkte": 274,
-   "kommentare": 0
-  },
-  {
-   "bereich": "KI",
-   "titel": "Reaktionen auf autonome Computersteuerung durch KI",
-   "text": "Die direkte Ausführung von Aufgaben auf Betriebssystemebene per Spracheingabe stößt auf reges Interesse. Diskutiert wird vor allem das Zusammenspiel mit bestehenden Schnittstellen und Programmen.",
-   "quelle": "Reddit",
-   "url": "https://www.reddit.com/r/artificial/comments/1ykxf6o/openai_demonstrates_realtime_ai_computer_use_with/",
-   "punkte": 188,
-   "kommentare": 58
-  },
-  {
    "bereich": "Spiele",
-   "titel": "Lob für strategische Überbau-Kampagne in Gates of Hell",
-   "text": "Spieler zeigen sich angetan von einer Modifikation, die rundenbasierte Truppenbewegungen auf einer Strategiekarte mit Taktikgefechten verbindet. Das Konzept erinnert viele an klassische Globalstrategiespiele.",
+   "titel": "Kritik an bunten und cartoonartigen Panzer-Skins",
+   "text": "Einige Spieler stören sich massiv an unrealistischen Event-Lackierungen und schalten diese daher lieber komplett ab.",
    "quelle": "Reddit",
-   "url": "https://www.reddit.com/r/GatesOfHellOstfront/comments/1yi4vum/i_created_a_total_warlike_campaign_for_gates_of/",
-   "punkte": 410,
-   "kommentare": 37
-  },
-  {
-   "bereich": "Spiele",
-   "titel": "Debatte über die richtige Balance bei Nachschubmechaniken",
-   "text": "Community-Mitglieder tauschen sich darüber aus, wie tiefgreifend Logistikketten in Strategiespielen simuliert werden sollten. Ein zu hoher Verwaltungsaufwand drohe den Spielfluss zu stören.",
-   "quelle": "Reddit",
-   "url": "https://www.reddit.com/r/GatesOfHellOstfront/comments/1yg5s21/hearts_of_conquest_showcase_supplychainmanagement/",
-   "punkte": 327,
-   "kommentare": 43
-  },
-  {
-   "bereich": "Spiele",
-   "titel": "Wunsch nach eindeutiger Unterscheidung spezieller Fahrzeuge",
-   "text": "In Panzerspielen fordern manche Teilnehmer klarere Markierungen zwischen Belohnungsfahrzeugen und regulären Premium-Panzern. Das Fehlen eindeutiger Kennzeichnungen sorge im Spielbetrieb regelmäßig für Verwirrung.",
-   "quelle": "Reddit",
-   "url": "https://www.reddit.com/r/WorldofTanks/comments/1ya4r93/premium_tankreward_tank_confusion_should_finally/",
+   "url": "https://www.reddit.com/r/WorldofTanks/comments/1ya2abf/i_just_cant_with_these_cartoon_looking_3d_styles/",
    "punkte": 300,
-   "kommentare": 34
+   "kommentare": 87
   },
   {
    "bereich": "Goa",
-   "titel": "Erfahrungsaustausch über Nüchternheit in der Psytrance-Szene",
-   "text": "Besucher von Partys diskutieren darüber, wie intensiv elektronische Musik ohne Rauschmittel erlebt wird. Viele betonen, dass treibende Rhythmen und Atmosphäre auch vollkommen nüchtern begeistern.",
+   "titel": "Ärgernis über KI-generierte Artworks bei Psytrance-Releases",
+   "text": "Manche Hörer zeigen sich enttäuscht darüber, dass selbst in der kreativ geprägten Goa-Szene visuelle Kunst zunehmend durch KI ersetzt wird.",
    "quelle": "Reddit",
-   "url": "https://www.reddit.com/r/psytrance/comments/1xy5swb/do_you_enjoy_psytrance_without_psychedelics_or/",
-   "punkte": 66,
-   "kommentare": 118
-  },
-  {
-   "bereich": "Goa",
-   "titel": "Diskussion über den musikalischen Einfluss von Zenon Records",
-   "text": "Fans beraten über die Vielfalt innerhalb des progressiven Psytrance und suchen nach klanglichen Alternativen zum dominierenden Label-Sound. Genannt werden dabei vor allem ältere Veröffentlichungen aus Brasilien.",
-   "quelle": "Reddit",
-   "url": "https://www.reddit.com/r/psytrance/comments/1ydgesj/recently_discovered_zenon_and_completely_fell_in/",
-   "punkte": 53,
-   "kommentare": 59
-  },
-  {
-   "bereich": "Goa",
-   "titel": "Zuspruch für kleine Geschenke auf Psytrance-Festivals",
-   "text": "Das unentgeltliche Verteilen von handgefertigten Schmuckstücken stößt auf Begeisterung. Solche Gesten ohne kommerziellen Hintergrund spiegeln für viele den ursprünglichen Gemeinschaftssinn der Szene wider.",
-   "quelle": "Reddit",
-   "url": "https://www.reddit.com/r/psytrance/comments/1yf68t3/handmade_jewelry_for_psytrance_festivals/",
-   "punkte": 49,
-   "kommentare": 12
+   "url": "https://www.reddit.com/r/psytrance/comments/1y58dxu/aigenerated_album_covers/",
+   "punkte": 118,
+   "kommentare": 121
   }
  ]
 }
